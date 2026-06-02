@@ -12,18 +12,18 @@ export default function Navbar() {
           <div className="flex items-center gap-2 sm:gap-3 min-w-0">
 
             <a href="#" className="flex items-center gap-2 sm:gap-3">
-              <img
-                src="/public/HawkStack.png"
-                alt="HawkStack"
-                className="h-7 sm:h-8 w-auto bg-white rounded-[3px] shrink-0"
-              />
+             <img
+  src="/HawkStack.png"
+  alt="HawkStack"
+  className="h-7 sm:h-8 w-auto bg-white rounded-[3px] shrink-0"
+/>
 
               <div className="bg-white h-7 sm:h-8 w-[90px] sm:w-[111.24px] py-[4px] pl-[3px] rounded-[3px] shrink-0">
                 <img
-                  src="/public/RedHat.png"
-                  alt="RedHat"
-                  className="h-5 sm:h-6 w-auto bg-white"
-                />
+  src="/RedHat.png"
+  alt="RedHat"
+  className="h-5 sm:h-6 w-auto bg-white"
+/>
               </div>
             </a>
 

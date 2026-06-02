@@ -78,10 +78,10 @@ export default function FirstPage() {
         {/* Orange box = child of 1 (2) */}
         <div className="absolute top-0 left-0 w-[280px] sm:w-[350px] md:w-[400px] lg:w-[450px] h-[260px] sm:h-[320px] md:h-[380px] lg:h-[420px] rounded-md flex items-center">
           <div className="cube pl-6 sm:pl-10 md:pl-16 lg:pl-20 pt-10 sm:pt-16 md:pt-24 lg:pt-29">
-             <img 
-               src="/public/cubepic.png" 
-               className="w-full h-auto object-contain"
-             />
+             <img
+  src="/cubepic.png"
+  className="w-full h-auto object-contain"
+/>
            </div>
           {/* yellow box */}
           
@@ -96,7 +96,11 @@ export default function FirstPage() {
         {/* Purple box  */}
         <div className="absolute left-0 bottom-0 w-24 sm:w-32 md:w-36 lg:w-40 h-32 sm:h-40 md:h-48 lg:h-53 flex items-end justify-center z-20 p-2">
           <div className="border-2 rounded-xl border-red-600 animate-move-up-down w-full h-24 sm:h-32 md:h-36 lg:h-40">
-            <img src="/public/RHCSA.jpg" alt="Cloud and lock" className=" w-full h-full rounded-xl object-cover"/>
+           <img
+  src="/RHCSA.jpg"
+  alt="Cloud and lock"
+  className="w-full h-full rounded-xl object-cover"
+/>
             </div>
         </div>
 
